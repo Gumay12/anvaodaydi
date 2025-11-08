@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Phiếu bé khỏe bé ngoan cho AnhKhoa 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login" id="loginDiv">
+    <h1>💖 hãy chọn pass đúng 💖</h1>
+    <input type="password" id="password" placeholder="Nhập mật khẩu 😘">
+    <button onclick="login()">Đăng nhập</button>
+    <p id="loginMsg"></p>
+</div>
+
+<div class="quiz" id="quizDiv">
+    <h1>phiếu bé khỏe bé ngoan 💕</h1>
+    <p>hãy + thêm phiếu cho AnhKhoa </p>
+    <div class="buttons">
+        <button class="btn" id="plusBtn" onclick="addScore()">+1 😍</button>
+        <button class="btn" id="minusBtn" onclick="wrongScore()">-1 😢</button>
+    </div>
+    <p id="message"></p>
+</div>
+
+<audio id="popSound" src="pop.mp3"></audio>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
